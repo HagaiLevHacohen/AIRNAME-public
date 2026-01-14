@@ -1,0 +1,126 @@
+Додаток № 2
+до Договору поставки № ІФ-6
+від <<<10>>> Листопада 2023 р.
+Опитувальний лист
+MVT PLUS LLC
+NNT
+PLUS
+Kyiv, Ukraine
+tel.: +38 050 258 7559
+Poland Republic, Warsaw
+tel.: +48 727 846 445
+Kazakhstan, Astana
+tel.: +7 707 341 67 38
+e-mail: sales.dept.mvt@gmail.com
+web: www.mvt-plus.com
+Опитувальний лист на трансформатори напруги середньої напруги з литою ізоляцією
+Questionnaire for medium voltage voltage transformers with molded insulation
+n/n
+1.
+Тип/Туре
+Виконання / Execution
+2.
+(construction)
+3.
+Кількість, шт/ Quantity, Nos.
+4.
+5.
+6.
+Замовник/Customer:
+ТОВ Мв Трейд Плюс
+Контактна особа/Contact person:
+Телефон/phone:
+E-mail
+Об'єкт/Object:
+No
+Параметр
+Parameters
+ТОВ «НВП «ВЕК-ТОР»
++38 097 092 23 31
+vbayron@ukr.net
+ХАРКІВСЬКА ТЕЦ-5
+Однополюсний (заземлюємий)/ Single pole (grounded)
+Двополюсний (незаземлюємий)/ Two-pole (not
+grounded)
+Номінальна напруга / Rated voltage, kV
+Найбільша робоча напруга, кВ / Highest rated system voltage, kV
+Напруга первинної обмотки, В / Primary winding voltage, V
+Необхідні значення
+Required value
+JNT 12
+Tak/Yes
+3
+6.3
+7.2
+6300/v3
+7.
+8.
+9.
+10.
+Час протікання струму КЗ, с / Short-time thermal current duration, sec
+Довжина шляху витоку, мм/кВ/ Minimum creepage distance, mm/kv
+Коефіцієнт краткочасної перенапруги (30 с) / Voltage factor (30 sec)
+Номінальна частота, Гц / Rated frequency, Hz
+11.
+Однохвилинна випробувальна напруга промислової частоти, кВ / Rated power
+frequency withstand voltage, kV
+222
+20
+1.2
+50
+20
+12.
+Випробульна напруга повного грозового імпульсу, кВ /
+Rated full lightning impulse withstand voltage, kV
+60
+60
+13.
+Температура оточуючого середовища / Temperature range
++5 +25
+14.
+Сейсмічна стійкість MSK-64/Seismic stability of MSK-64
+6
+15.
+Наявність пристрою захисту від ферорезонансу/The presence of a device for
+protection against ferroresonance
+Hi/No
+16.
+Наявність запобіжників/ Availability of fuses
+Hi/No
+17.
+Параметри вторинних обмоток / Secondary windings characteristics
+№ обмотки
+Вторинна напруга обмотки, В
+Клас точності
+Winding No
+Secondary winding voltage, V
+Accuracy class
+Потужність, ВА
+Burden, VA
+1
+2
+100/v3
+100/3
+0.5
+ЗР
+50
+200
+Інші вимоги/ Other requirements:
+Інші вимоги/ Other requirements:
+З ОБМЕЖЕНОЮ
+ВІДПОВІДАЛЬНІСТЮ
+"НАУКОВО ВІЯ ОБНИЧЕ
+*
+ПІДПИСИ СТОРІН
+'PM.H.
+Горбенко В.С./
+*
+Муковоз К.К./
+*
+MV
+'PM.H.
+41646330
+PLUS
+LTD
+MICTO
+Харків

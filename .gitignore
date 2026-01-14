@@ -1,0 +1,7 @@
+venv/
+dist/
+build/
+poppler/
+tesseract/
+*.exe
+.env

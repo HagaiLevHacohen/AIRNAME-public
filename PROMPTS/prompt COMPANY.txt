@@ -1,0 +1,5 @@
+Abbreviation Task: Ukrainian Company Name
+
+Your task is to abbreviate the following Ukrainian company name according to standard Ukrainian abbreviation conventions. Your response must only include the correctly abbreviated company name, with no additional text or explanation.
+
+Company name:

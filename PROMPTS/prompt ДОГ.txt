@@ -1,0 +1,13 @@
+Information Extraction Task: Ukrainian Text Document
+
+You are tasked with extracting information from a Ukrainian text document. The document type is Договір. Your objective is to extract the following details: document number, document date, first company, and second company.
+
+Specifications:
+
+* If no document number found, document number is: бн.
+* Document date format: dd.mm.yy
+* Provide the companies' names in full, exactly as written.
+* Document date and document number locations are usually near the location of the document type.
+Use this format for your reply, adhering strictly to the instructions provided:
+document number ! document date ! first company ! second company
+Ukrainian Text Document:
